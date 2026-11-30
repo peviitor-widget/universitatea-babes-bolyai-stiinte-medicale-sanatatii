@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3455809",
+    "title": "PROIECTANT INGINER MECANIC",
+    "company": "EUROART SRL",
+    "location": [
+      "Craiova",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.922Z",
+    "status": "scraped",
+    "tags": [
+      "CAD/CAM",
+      "Structuri mecanice"
+    ],
+    "matchPercentage": 65,
+    "reason": "Nivelul sub 3 ani e potrivit, iar proiectarea mecanică folosește CAD/CAM și analiza structurală, deși postul nu e specific medical."
+  },
+  {
+    "url": "https://ferex.ro/jobs/inginer-productie-inginer-mecanic",
+    "title": "Inginer productie ( Inginer mecanic)",
+    "company": "FEREX PARTNER SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.528Z",
+    "status": "scraped",
+    "tags": [
+      "Desen tehnic",
+      "CAD/CAM"
+    ],
+    "matchPercentage": 65,
+    "reason": "Analiza specificatiilor, desenul tehnic si programarea echipamentelor CNC folosesc direct competentele mele, iar nivelul permite un absolvent la inceput de cariera."
+  }
+]
