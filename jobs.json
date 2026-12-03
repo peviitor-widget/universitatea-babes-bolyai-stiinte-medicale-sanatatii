@@ -8,87 +8,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
+    "date": "2026-12-02T01:50:37.348Z",
     "status": "scraped",
     "tags": [
-      "Sisteme embedded",
-      "Microcontrolori"
+      "sisteme embedded",
+      "procesare de semnale"
     ],
-    "matchPercentage": 72,
-    "reason": "Working student embedded AI/ADAS, nivel de stagiu și competențe embedded directe."
+    "matchPercentage": 68,
+    "reason": "Poziție de working student pe embedded ADAS, nivel perfect pentru student și cu aplicare directă a competențelor de sisteme embedded."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3236413",
-    "title": "TEHNICIAN ELECTRONICA",
-    "company": "UNICONSTRUCT SRL",
+    "url": "https://apply.workable.com/j/93AABAA821",
+    "title": "Embedded C Software Engineer | Aviation",
+    "company": "GARMIN SERV SRL",
     "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.587Z",
-    "status": "scraped",
-    "tags": [
-      "Electronică",
-      "Instrumentație"
-    ],
-    "matchPercentage": 65,
-    "reason": "Tehnician electronică entry-level care folosește direct competențe de electronică și instrumentație."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
-    "title": "Working Student Laboratory Support (Electronics Testing)",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
-    "status": "scraped",
-    "tags": [
-      "circuite electronice",
-      "testare"
-    ],
-    "matchPercentage": 65,
-    "reason": "Stagiu de laborator pentru testare și diagnosticare electronică, cu potrivire parțială pe circuite electronice și testare."
-  },
-  {
-    "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-mentenanta-hemeius-bacau/99253797",
-    "title": "INGINER MENTENANTA Hemeius-Bacau",
-    "company": "VIMERCATI EAST EUROPE SRL",
-    "location": [
-      "Bacău",
-      "Roman",
-      "Piatra-Neamț",
-      "Hemeiuș",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:23:14Z",
+    "date": "2026-12-02T03:34:20.275Z",
     "status": "scraped",
     "tags": [
-      "electronica",
-      "automatizari"
+      "sisteme embedded",
+      "microcontrolori"
     ],
-    "matchPercentage": 62,
-    "reason": "Mentenanță utilaje de producție auto folosind electronică, mecanică și automatizări la nivel de student, dar domeniu industrial nu medical."
-  },
-  {
-    "url": "https://cauta.ro/locuri-de-munca/anunt/montator-reglor-depanator-aparate-electronice-telecomunicatii-radio-bucuresti-sectorul-3-3456046",
-    "title": "Montator-reglor, depanator aparate electronice, telecomunicații, radio",
-    "company": "SE CAUTĂ OM S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.556Z",
-    "status": "scraped",
-    "tags": [
-      "Electronică",
-      "Mentenanță"
-    ],
-    "matchPercentage": 60,
-    "reason": "Depanator de aparate electronice valorifică competențe de electronică, dar într-un rol de atelier/telecom."
+    "matchPercentage": 65,
+    "reason": "Dezvoltare software embedded în C pentru aviație folosește direct competențele de sisteme embedded și microcontrolori, cu nivel potrivit debutanților."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156518857-embedded-software-engineer-adas-functions-realization-for-driving",
@@ -99,31 +44,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
+    "date": "2026-12-02T01:50:37.348Z",
     "status": "scraped",
     "tags": [
-      "Sisteme embedded",
-      "Microcontrolori"
+      "sisteme embedded",
+      "automatizare"
     ],
-    "matchPercentage": 60,
-    "reason": "Embedded software automotive, potrivire parțială pe competențe embedded la nivel probabil mid."
-  },
-  {
-    "url": "https://apply.workable.com/j/93AABAA821",
-    "title": "Embedded C Software Engineer | Aviation",
-    "company": "GARMIN CLUJ SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T17:43:19.532Z",
-    "status": "scraped",
-    "tags": [
-      "Sisteme embedded",
-      "Microcontrolori"
-    ],
-    "matchPercentage": 60,
-    "reason": "Embedded C în aviație, potrivire parțială pe dezvoltare embedded/microcontrolori."
+    "matchPercentage": 62,
+    "reason": "Rol de inginer software embedded pentru funcții ADAS, cu aplicare a competențelor embedded și de automatizare, nivel entry/junior."
   }
 ]
