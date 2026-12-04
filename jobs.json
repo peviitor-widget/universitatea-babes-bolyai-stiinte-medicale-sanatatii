@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
-    "title": "Working Student Embedded ADAS Software",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
-    "status": "scraped",
-    "tags": [
-      "sisteme embedded",
-      "procesare de semnale"
-    ],
-    "matchPercentage": 68,
-    "reason": "Poziție de working student pe embedded ADAS, nivel perfect pentru student și cu aplicare directă a competențelor de sisteme embedded."
-  },
-  {
     "url": "https://apply.workable.com/j/93AABAA821",
     "title": "Embedded C Software Engineer | Aviation",
     "company": "GARMIN SERV SRL",
@@ -26,31 +8,30 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T03:34:20.275Z",
+    "date": "2026-12-03T17:59:32.049Z",
     "status": "scraped",
     "tags": [
-      "sisteme embedded",
+      "embedded",
       "microcontrolori"
     ],
-    "matchPercentage": 65,
-    "reason": "Dezvoltare software embedded în C pentru aviație folosește direct competențele de sisteme embedded și microcontrolori, cu nivel potrivit debutanților."
+    "matchPercentage": 72,
+    "reason": "Embedded C Engineer potrivit pe dezvoltarea de sisteme embedded si microcontrolori, nivel adecvat."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156518857-embedded-software-engineer-adas-functions-realization-for-driving",
-    "title": "Embedded Software Engineer – ADAS Functions Realization for Driving",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3236413",
+    "title": "TEHNICIAN ELECTRONICA",
+    "company": "UNICONSTRUCT SRL",
     "location": [
-      "Cluj-Napoca",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
+    "date": "2026-12-03T17:59:32.026Z",
     "status": "scraped",
     "tags": [
-      "sisteme embedded",
-      "automatizare"
+      "electronica",
+      "instrumentatie"
     ],
-    "matchPercentage": 62,
-    "reason": "Rol de inginer software embedded pentru funcții ADAS, cu aplicare a competențelor embedded și de automatizare, nivel entry/junior."
+    "matchPercentage": 60,
+    "reason": "Tehnician electronica fara experienta, potrivire partiala pe circuite si instrumentatie electronica."
   }
 ]
