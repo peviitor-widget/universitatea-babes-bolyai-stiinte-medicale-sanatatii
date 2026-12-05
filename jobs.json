@@ -1,37 +1,20 @@
 [
   {
-    "url": "https://apply.workable.com/j/93AABAA821",
-    "title": "Embedded C Software Engineer | Aviation",
-    "company": "GARMIN SERV SRL",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
+    "title": "Working Student Embedded ADAS Software",
+    "company": "ROBERT BOSCH SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:32.049Z",
+    "date": "2026-12-04T14:35:34.203Z",
     "status": "scraped",
     "tags": [
-      "embedded",
-      "microcontrolori"
+      "sisteme embedded",
+      "procesare semnale"
     ],
-    "matchPercentage": 72,
-    "reason": "Embedded C Engineer potrivit pe dezvoltarea de sisteme embedded si microcontrolori, nivel adecvat."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3236413",
-    "title": "TEHNICIAN ELECTRONICA",
-    "company": "UNICONSTRUCT SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.026Z",
-    "status": "scraped",
-    "tags": [
-      "electronica",
-      "instrumentatie"
-    ],
-    "matchPercentage": 60,
-    "reason": "Tehnician electronica fara experienta, potrivire partiala pe circuite si instrumentatie electronica."
+    "matchPercentage": 65,
+    "reason": "Rol de working student embedded cu AI/computer vision, potrivit partial pe sisteme embedded si procesare de semnale."
   }
 ]
