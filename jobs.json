@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
+    "title": "Working Student Embedded ADAS Software",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:57:59.115Z",
+    "status": "scraped",
+    "tags": [
+      "sisteme embedded",
+      "microcontrolori"
+    ],
+    "matchPercentage": 66,
+    "reason": "Dezvoltare software embedded pe hardware dedicat pentru ADAS, folosind direct competențele de sisteme embedded."
+  },
+  {
+    "url": "https://apply.workable.com/j/93AABAA821",
+    "title": "Embedded C Software Engineer | Aviation",
+    "company": "GARMIN CLUJ SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:25:27.790Z",
+    "status": "scraped",
+    "tags": [
+      "sisteme embedded",
+      "circuite digitale"
+    ],
+    "matchPercentage": 60,
+    "reason": "Dezvoltare software embedded în C pentru aviație, competență tehnică direct transferabilă."
+  }
+]
