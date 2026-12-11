@@ -8,49 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
       "Sisteme embedded",
-      "Procesare semnale"
+      "procesare de semnale"
     ],
-    "matchPercentage": 68,
-    "reason": "Working student in embedded software si computer vision pentru ADAS, nivel de student cu competente embedded si de procesare aplicabile partial."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP",
-    "title": "Inginer Calitate Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Constanta",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "Instalații electrice",
-      "Testare"
-    ],
-    "matchPercentage": 63,
-    "reason": "Inginer control calitate lucrări electrice folosește instalații electrice și testare, potrivire parțială de domeniu."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166248800-junior-electrical-engineer",
-    "title": "Junior Electrical Engineer",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:23:17.470Z",
-    "status": "scraped",
-    "tags": [
-      "Instalații electrice",
-      "Echipamente electrice"
-    ],
-    "matchPercentage": 63,
-    "reason": "Inginer electric junior pentru mentenanța echipamentelor și instalațiilor electrice, potrivire parțială pe electricitate."
+    "matchPercentage": 65,
+    "reason": "Student working pe software embedded și computer vision, folosește competențele de sisteme embedded și procesare de semnale."
   },
   {
     "url": "https://careers.bmwtechworks.ro/jobs/8528985-industrial-automation-embedded-systems-engineer",
@@ -61,50 +26,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T19:58:01.444Z",
+    "date": "2026-12-10T21:57:45.880Z",
     "status": "scraped",
     "tags": [
-      "Automatizare",
+      "automatizare",
       "Sisteme embedded"
     ],
     "matchPercentage": 62,
-    "reason": "Automatizare industriala si sisteme embedded cu PLC in mediul auto, potrivire partiala pe automatizare si embedded."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/hdJCNz3hKz",
-    "title": "Inginer Calitate Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "Instalații electrice",
-      "Testare"
-    ],
-    "matchPercentage": 62,
-    "reason": "Inginer calitate pentru lucrări electrice folosește competențe de instalații electrice și testare, potrivire parțială în infrastructură energetică."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/oguBZks74u",
-    "title": "Inginer Calitate Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:14:00Z",
-    "status": "scraped",
-    "tags": [
-      "Instalații electrice",
-      "Testare"
-    ],
-    "matchPercentage": 62,
-    "reason": "Inginer calitate electrice presupune verificare și testare instalații electrice, potrivire parțială cu competențele tale."
+    "reason": "Automatizare industrială și sisteme embedded cu PLC și senzori, aliniat parțial cu competențele de automatizare și embedded."
   },
   {
     "url": "https://apply.workable.com/j/93AABAA821",
@@ -115,13 +44,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T19:38:31.404Z",
+    "date": "2026-12-10T21:36:16.151Z",
     "status": "scraped",
     "tags": [
       "Sisteme embedded",
-      "Microcontrolori"
+      "microcontrolori"
     ],
     "matchPercentage": 60,
-    "reason": "Inginer software embedded C in aviatie, potrivire partiala doar pe competenta de sisteme embedded si microcontrolori."
+    "reason": "Software embedded în C pentru aviație, folosește competențele de sisteme embedded și microcontrolori."
   }
 ]
